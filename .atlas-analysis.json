@@ -1,0 +1,118 @@
+{
+  "projectType": "framework",
+  "projectName": "ForgeOAgent",
+  "projectDescription": "A modular Python framework for building, managing, and running AI agents powered by Google Gemini, with support for custom tools, system prompts, CLI, and a FastAPI web interface.",
+  "theme": "palm",
+  "primaryColor": "#6C63FF",
+  "lightColor": "#EEF0FF",
+  "darkColor": "#3B3580",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/agent-modes",
+              "concepts/system-prompts",
+              "concepts/mcp-tools"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/creating-custom-agents",
+              "guides/adding-system-prompts",
+              "guides/adding-mcp-tools",
+              "guides/web-server",
+              "guides/shortcuts",
+              "guides/configuration"
+            ]
+          },
+          {
+            "group": "CLI Reference",
+            "pages": [
+              "cli/overview",
+              "cli/server",
+              "cli/execute",
+              "cli/prompt",
+              "cli/executors",
+              "cli/inquirers",
+              "cli/shortcut",
+              "cli/config"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Python API",
+            "pages": [
+              "api/gemini-client",
+              "api/executor-controller",
+              "api/inquirer-controller",
+              "api/agent-manager"
+            ]
+          },
+          {
+            "group": "REST API",
+            "pages": [
+              "api/rest/overview",
+              "api/rest/process",
+              "api/rest/agents",
+              "api/rest/content-images"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Dual agent modes: Inquirer (quick tasks) and Executor (complex code-generating workflows)",
+    "Plugin system: auto-discover tools from mcp/tools/ and system prompts from mcp/system_prompts/",
+    "Google Gemini-powered code generation and execution",
+    "FastAPI web server with password and API key authentication",
+    "CLI interface via `forgeoagent` command with server, execute, prompt, and shortcut subcommands",
+    "Cross-platform support (Windows & Linux) with keyboard shortcut automation",
+    "Persistent agent memory: save and reload agent conversations for context-aware automation",
+    "Automatic Python package installation for generated code dependencies"
+  ],
+  "publicApiSurface": [
+    "GeminiAPIClient.generate_content",
+    "GeminiAPIClient.search_content",
+    "create_master_executor",
+    "save_last_executor",
+    "print_available_executors",
+    "inquirer_using_selected_system_instructions",
+    "print_available_inquirers",
+    "auto_import_inquirers",
+    "POST /api/process",
+    "POST /api/process-with-key",
+    "POST /api/content-images",
+    "POST /api/content-images-with-key",
+    "GET /api/prompt-types",
+    "GET /api/agents",
+    "GET /api/system-instructions",
+    "POST /api/save-agent",
+    "GET /health",
+    "forgeoagent server",
+    "forgeoagent execute",
+    "forgeoagent prompt",
+    "forgeoagent executors",
+    "forgeoagent inquirers",
+    "forgeoagent shortcut",
+    "forgeoagent config"
+  ]
+}
